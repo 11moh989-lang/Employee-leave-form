@@ -1,0 +1,5 @@
+{
+  "name": "Awqaf Ajloun Portals",
+  "description": "An application for Awqaf Ajloun employees and supervisors to manage leave requests and employee information, featuring three distinct portals: Employee, Leave Supervisor, and Area Mosque Supervisor.",
+  "requestFramePermissions": []
+}
